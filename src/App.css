@@ -36,3 +36,13 @@
     transform: rotate(360deg);
   }
 }
+ul{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+body{
+  background: linear-gradient( to bottom,#fff1eb , #ace0f9 );
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
